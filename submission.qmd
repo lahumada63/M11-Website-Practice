@@ -1,9 +1,11 @@
 
 ---
 title: "M11 Hands-on Practice: Website Submission"
+navbar: false
 format:
   html:
     embed-resources: true
+    toc: false
 ---
 
 ## Hands-on Website Practice
@@ -21,3 +23,4 @@ The website includes my Home page, Case 31 Credit Union Dashboard, CSS/SCSS exam
 **GitHub Repository:**
 
 [View My GitHub Repository](https://github.com/lahumada63/M11-Website-Practice)
+
