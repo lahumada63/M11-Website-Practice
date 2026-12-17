@@ -1,0 +1,23 @@
+
+---
+title: "M11 Hands-on Practice: Website Submission"
+format:
+  html:
+    embed-resources: true
+---
+
+## Hands-on Website Practice
+
+For this assignment, I created a Quarto website to showcase my professional background, digital marketing skills, and experience using Quarto.
+
+The website includes my Home page, Case 31 Credit Union Dashboard, CSS/SCSS examples, and Quarto Listings.
+
+## Website Links
+
+**Published Website:**
+
+[View My Hands-on Practice Website](https://lahumada63.github.io/M11-Website-Practice/)
+
+**GitHub Repository:**
+
+[View My GitHub Repository](https://github.com/lahumada63/M11-Website-Practice)

@@ -1,0 +1,22 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Hands-on Website Practice"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: dashboard.qmd
+        text: Case 31 Dashboard
+      - href: styling.qmd
+        text: CSS/SCSS
+      - href: listings.qmd
+        text: Quarto Listings
+
+format:
+  html:
+    theme: cosmo
+    toc: true
+    css: styles.css

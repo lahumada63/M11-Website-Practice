@@ -1,0 +1,109 @@
+
+---
+title: " Case31 Employees Federal Credit Union Dashboard"
+format:
+  dashboard:
+    scrolling: true
+---
+
+```{r}
+#| include: false
+
+results <- read.csv("case31_summary.csv")
+```
+
+# Member Satisfaction Overview
+
+This dashboard analyzes survey data from Case 31: Employees Federal Credit Union (EFCU) as part of my Master of Science in Digital Marketing coursework.
+
+The analysis focuses on member satisfaction, employee performance, and awareness of financial services offered by the credit union.
+
+## Key Performance Metrics
+
+```{r}
+#| content: valuebox
+#| title: "Survey Records"
+
+list(value = results$Value[1])
+```
+
+```{r}
+#| content: valuebox
+#| title: "Survey Variables"
+
+list(value = results$Value[2])
+```
+
+```{r}
+#| content: valuebox
+#| title: "Average Employee Rating"
+
+list(value = paste0(round(results$Value[3], 2), " / 5"))
+```
+
+```{r}
+#| content: valuebox
+#| title: "Positive Management Rating"
+
+list(value = paste0(round(results$Value[4], 1), "%"))
+```
+
+# Employee Satisfaction Analysis
+
+## Employee Performance Ratings
+
+```{r}
+#| echo: false
+
+employees <- results[5:8, ]
+
+barplot(
+  employees$Value,
+  names.arg = employees$Metric,
+  col = "steelblue",
+  main = "Average Employee Performance Ratings",
+  ylab = "Average Rating",
+  ylim = c(0, 5),
+  cex.names = 0.85
+)
+```
+
+## What This Tells Us
+
+This chart compares member perceptions of employee courtesy, helpfulness, professionalism, and availability. Comparing these ratings can help identify areas where the credit union is performing well and opportunities to improve member satisfaction.
+
+# Financial Service Awareness
+
+## Member Awareness of Financial Services
+
+```{r}
+#| echo: false
+#| fig-height: 6
+
+services <- results[9:22, ]
+services <- services[order(services$Value), ]
+
+par(mar = c(4, 12, 3, 2))
+
+barplot(
+  services$Value,
+  names.arg = services$Metric,
+  horiz = TRUE,
+  las = 1,
+  col = "steelblue",
+  main = "Awareness of Credit Union Services",
+  xlim = c(0, 100),
+  xlab = "Member Awareness (%)",
+  cex.names = 0.8
+)
+```
+
+## What This Tells Us
+
+This chart highlights member awareness of the financial services offered by the credit union. Understanding which services have lower awareness can help identify opportunities to improve marketing communications and promote available financial products.
+
+## Data Source and Methodology
+
+The data used in this dashboard comes from Case 31: Employees Federal Credit Union. Descriptive statistics were used to summarize survey responses and compare member perceptions.
+
+Employee ratings are measured on a five-point scale. Product awareness includes members who know about a service, regardless of whether they have used it. Positive management ratings include excellent and good responses. Missing and invalid responses are excluded.
