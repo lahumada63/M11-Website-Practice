@@ -16,6 +16,8 @@ website:
         text: Quarto Listings
       - href: https://github.com/lahumada63/M11-Website-Practice
         text: GitHub Repository
+      - href: https://lahumada63.github.io/M11-Website-Practice/
+        text: GitHub Pages
 
 format:
   html:
